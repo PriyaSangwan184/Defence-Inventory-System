@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+defence_inventory.db
+inventory_core
+inventory_core.exe
+.env
